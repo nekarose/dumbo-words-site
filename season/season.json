@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "appId": "dumbo_words",
+  "enabled": true,
+  "id": "christmas-2026",
+  "version": 1,
+  "start": "2026-11-30",
+  "end": "2026-12-31",
+  "images": [
+    "season/christmas-2026/xmas-1.webp",
+    "season/christmas-2026/xmas-2.webp",
+    "season/christmas-2026/xmas-3.webp"
+  ]
+}

@@ -14,6 +14,7 @@
 | support/index.html | 지원 안내 | 문의 nekarose@gmail.com |
 | app-ads.txt | 광고 판매자 정보 | pub-9055371492725478. 실제로 읽히는 건 루트 nekarose.github.io/app-ads.txt(이미 같은 줄) |
 | version.json | iOS/Android 버전 안내 | enabled=false, storeUrl=null |
+| season/season.json · season/<id>/ | 철 배경(12월 크리스마스 등) | 앱 2.5.0(빌드 16)부터 읽어요 |
 | tools/validate.py | 로컬 파일 검증 | 표준 Python만 사용 |
 
 실행: `python3 tools/validate.py`
@@ -91,3 +92,17 @@ storeUrl 을 채운 다음 enabled=true. `python3 tools/validate.py` 로 확인�
 - [Google Play 가족 정책](https://support.google.com/googleplay/android-developer/answer/9893335?hl=en)
 - [AdMob 판매자 파일](https://support.google.com/admob/answer/9363762?hl=en)
 - [GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages)
+
+## 철 배경 (season.json, 앱 §72)
+
+앱 **2.5.0(빌드 16)부터** 켤 때 `season/season.json` 을 읽고, `start`~`end`(그날 포함, 기기 날짜) 동안
+홈 배경과 게임 먼 바다를 `images` 그림으로 바꿔요. 구간(20단계)마다 그림을 차례로 돌려 써요.
+기간이 끝나면 앱이 스스로 원래 배경으로 돌아가요 — 파일을 지우지 않아도 돼요.
+
+- 그림을 바꾸려면 파일을 고치고 **`version` 을 1 올려요.** 앱은 `id`·`version` 이 바뀔 때만 다시 받아요.
+  날짜만 바꿀 때는 버전을 안 올려도 돼요.
+- 그림: 이 저장소 안 상대 경로, webp/png/jpg, 장당 3MB·여덟 장까지, 세로 9:16(941×1672 권장).
+  홈과 게임 가운데가 비어 있어야 해요(캐릭터와 길이 지나가요).
+- 기간은 62일까지. `enabled: false` 거나 파일을 지우면(404) 앱은 받아 둔 그림을 지워요.
+- 그림 원본·프롬프트: 앱 저장소 `design/notebook-concept/set-christmas-20261130/`.
+
