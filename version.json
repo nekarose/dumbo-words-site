@@ -2,32 +2,32 @@
   "schemaVersion": 1,
   "appId": "dumbo_words",
   "enabled": true,
-  "updatedAt": "2026-11-09",
+  "updatedAt": "2026-12-01",
   "platforms": {
     "ios": {
       "bundleId": "com.nekarose.dumboWords",
-      "latestVersion": "2.4.0",
-      "latestBuild": 15,
+      "latestVersion": "2.5.0",
+      "latestBuild": 16,
       "minimumSupportedBuild": 1,
       "storeUrl": "https://apps.apple.com/app/id6819471139",
       "forceUpdate": false,
       "releaseNotes": [
-        "복습이 새로워졌어요",
-        "단어 보고 뜻 고르기, 듣고 고르기",
-        "여러 단어장 복습을 한 번에"
+        "12월에는 바다가 크리스마스로 꾸며져요",
+        "크리스마스 세트 — 산타 모자·눈송이 안경·빨간 목도리",
+        "단어장에도 실력 확인이 생겼어요"
       ]
     },
     "android": {
       "applicationId": "com.nekarose.dumbowords",
-      "latestVersion": "2.4.0",
-      "latestBuild": 15,
+      "latestVersion": "2.5.0",
+      "latestBuild": 16,
       "minimumSupportedBuild": 1,
       "storeUrl": "https://play.google.com/store/apps/details?id=com.nekarose.dumbowords",
       "forceUpdate": false,
       "releaseNotes": [
-        "복습이 새로워졌어요",
-        "단어 보고 뜻 고르기, 듣고 고르기",
-        "여러 단어장 복습을 한 번에"
+        "12월에는 바다가 크리스마스로 꾸며져요",
+        "크리스마스 세트 — 산타 모자·눈송이 안경·빨간 목도리",
+        "단어장에도 실력 확인이 생겼어요"
       ]
     }
   }
