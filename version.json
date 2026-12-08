@@ -2,32 +2,32 @@
   "schemaVersion": 1,
   "appId": "dumbo_words",
   "enabled": true,
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-08",
   "platforms": {
     "ios": {
       "bundleId": "com.nekarose.dumboWords",
-      "latestVersion": "2.5.0",
-      "latestBuild": 16,
+      "latestVersion": "2.6.0",
+      "latestBuild": 17,
       "minimumSupportedBuild": 1,
       "storeUrl": "https://apps.apple.com/app/id6819471139",
       "forceUpdate": false,
       "releaseNotes": [
-        "12월에는 바다가 크리스마스로 꾸며져요",
-        "크리스마스 세트 — 산타 모자·눈송이 안경·빨간 목도리",
-        "단어장에도 실력 확인이 생겼어요"
+        "숙어 단어장이 생겼어요",
+        "숙어를 보고 뜻을 골라요",
+        "기초부터 관용구까지 25단계"
       ]
     },
     "android": {
       "applicationId": "com.nekarose.dumbowords",
-      "latestVersion": "2.5.0",
-      "latestBuild": 16,
+      "latestVersion": "2.6.0",
+      "latestBuild": 17,
       "minimumSupportedBuild": 1,
       "storeUrl": "https://play.google.com/store/apps/details?id=com.nekarose.dumbowords",
       "forceUpdate": false,
       "releaseNotes": [
-        "12월에는 바다가 크리스마스로 꾸며져요",
-        "크리스마스 세트 — 산타 모자·눈송이 안경·빨간 목도리",
-        "단어장에도 실력 확인이 생겼어요"
+        "숙어 단어장이 생겼어요",
+        "숙어를 보고 뜻을 골라요",
+        "기초부터 관용구까지 25단계"
       ]
     }
   }
