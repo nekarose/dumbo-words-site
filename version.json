@@ -2,32 +2,32 @@
   "schemaVersion": 1,
   "appId": "dumbo_words",
   "enabled": true,
-  "updatedAt": "2026-12-13",
+  "updatedAt": "2026-12-15",
   "platforms": {
     "ios": {
       "bundleId": "com.nekarose.dumboWords",
-      "latestVersion": "2.7.0",
-      "latestBuild": 18,
+      "latestVersion": "2.8.0",
+      "latestBuild": 19,
       "minimumSupportedBuild": 1,
       "storeUrl": "https://apps.apple.com/app/id6819471139",
       "forceUpdate": false,
       "releaseNotes": [
-        "5단계마다 복습 도전이 생겼어요",
-        "짝 맞추기·철자 맞추기로 복습해요",
-        "초등 단어장에 새 단어 미리 보기"
+        "커브를 따라 질주해요",
+        "7개 연속 정답이면 보호막이 생겨요",
+        "틀린 단어를 맞히면 조개 2개를 더 받아요"
       ]
     },
     "android": {
       "applicationId": "com.nekarose.dumbowords",
-      "latestVersion": "2.7.0",
-      "latestBuild": 18,
+      "latestVersion": "2.8.0",
+      "latestBuild": 19,
       "minimumSupportedBuild": 1,
       "storeUrl": "https://play.google.com/store/apps/details?id=com.nekarose.dumbowords",
       "forceUpdate": false,
       "releaseNotes": [
-        "5단계마다 복습 도전이 생겼어요",
-        "짝 맞추기·철자 맞추기로 복습해요",
-        "초등 단어장에 새 단어 미리 보기"
+        "커브를 따라 질주해요",
+        "7개 연속 정답이면 보호막이 생겨요",
+        "틀린 단어를 맞히면 조개 2개를 더 받아요"
       ]
     }
   }
