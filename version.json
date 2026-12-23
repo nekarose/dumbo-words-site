@@ -2,32 +2,32 @@
   "schemaVersion": 1,
   "appId": "dumbo_words",
   "enabled": true,
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-23",
   "platforms": {
     "ios": {
       "bundleId": "com.nekarose.dumboWords",
-      "latestVersion": "2.8.0",
-      "latestBuild": 19,
+      "latestVersion": "2.9.0",
+      "latestBuild": 20,
       "minimumSupportedBuild": 1,
       "storeUrl": "https://apps.apple.com/app/id6819471139",
       "forceUpdate": false,
       "releaseNotes": [
-        "커브를 따라 질주해요",
-        "7개 연속 정답이면 보호막이 생겨요",
-        "틀린 단어를 맞히면 조개 2개를 더 받아요"
+        "다시 온 날에는 짧은 복습부터",
+        "다섯 단어만 가볍게 떠올려요",
+        "내일 만날 단어를 미리 알려 줘요"
       ]
     },
     "android": {
       "applicationId": "com.nekarose.dumbowords",
-      "latestVersion": "2.8.0",
-      "latestBuild": 19,
+      "latestVersion": "2.9.0",
+      "latestBuild": 20,
       "minimumSupportedBuild": 1,
       "storeUrl": "https://play.google.com/store/apps/details?id=com.nekarose.dumbowords",
       "forceUpdate": false,
       "releaseNotes": [
-        "커브를 따라 질주해요",
-        "7개 연속 정답이면 보호막이 생겨요",
-        "틀린 단어를 맞히면 조개 2개를 더 받아요"
+        "다시 온 날에는 짧은 복습부터",
+        "다섯 단어만 가볍게 떠올려요",
+        "내일 만날 단어를 미리 알려 줘요"
       ]
     }
   }
