@@ -2,19 +2,19 @@
   "schemaVersion": 1,
   "appId": "dumbo_words",
   "enabled": true,
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-26",
   "platforms": {
     "ios": {
       "bundleId": "com.nekarose.dumboWords",
-      "latestVersion": "2.9.0",
-      "latestBuild": 20,
+      "latestVersion": "3.0.0",
+      "latestBuild": 21,
       "minimumSupportedBuild": 1,
       "storeUrl": "https://apps.apple.com/app/id6819471139",
       "forceUpdate": false,
       "releaseNotes": [
-        "다시 온 날에는 짧은 복습부터",
-        "다섯 단어만 가볍게 떠올려요",
-        "내일 만날 단어를 미리 알려 줘요"
+        "온 바다를 점토로 새로 빚었어요",
+        "덤보와 바다 토끼가 말랑말랑해졌어요",
+        "진도와 꾸미기는 그대로예요"
       ]
     },
     "android": {
