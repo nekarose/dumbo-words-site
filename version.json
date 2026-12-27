@@ -2,19 +2,19 @@
   "schemaVersion": 1,
   "appId": "dumbo_words",
   "enabled": true,
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2026-12-28",
   "platforms": {
     "ios": {
       "bundleId": "com.nekarose.dumboWords",
-      "latestVersion": "3.0.0",
-      "latestBuild": 21,
+      "latestVersion": "3.1.0",
+      "latestBuild": 22,
       "minimumSupportedBuild": 1,
       "storeUrl": "https://apps.apple.com/app/id6819471139",
       "forceUpdate": false,
       "releaseNotes": [
-        "온 바다를 점토로 새로 빚었어요",
-        "덤보와 바다 토끼가 말랑말랑해졌어요",
-        "진도와 꾸미기는 그대로예요"
+        "답을 알면 한 번 더 톡, 확신 돌진!",
+        "틀린 단어는 판 끝에 만회해요",
+        "돌진으로 맞히면 조개도 더 받아요"
       ]
     },
     "android": {
