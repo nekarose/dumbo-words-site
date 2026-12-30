@@ -2,19 +2,19 @@
   "schemaVersion": 1,
   "appId": "dumbo_words",
   "enabled": true,
-  "updatedAt": "2026-12-28",
+  "updatedAt": "2026-12-31",
   "platforms": {
     "ios": {
       "bundleId": "com.nekarose.dumboWords",
-      "latestVersion": "3.1.0",
-      "latestBuild": 22,
+      "latestVersion": "3.2.0",
+      "latestBuild": 23,
       "minimumSupportedBuild": 1,
       "storeUrl": "https://apps.apple.com/app/id6819471139",
       "forceUpdate": false,
       "releaseNotes": [
-        "답을 알면 한 번 더 톡, 확신 돌진!",
-        "틀린 단어는 판 끝에 만회해요",
-        "돌진으로 맞히면 조개도 더 받아요"
+        "단어마다 복습할 날이 따로 생겼어요",
+        "며칠 쉬어도 밀린 단어가 기다려요",
+        "7일 약속을 지키면 조개 30개!"
       ]
     },
     "android": {
