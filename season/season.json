@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "appId": "dumbo_words",
-  "enabled": true,
+  "enabled": false,
   "id": "christmas-2026",
   "version": 1,
   "start": "2026-12-01",
